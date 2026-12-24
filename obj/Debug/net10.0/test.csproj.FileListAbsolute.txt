@@ -31,4 +31,5 @@ C:\Users\LENOVO\source\repos\test\test\obj\Debug\net10.0\refint\test.dll
 C:\Users\LENOVO\source\repos\test\test\obj\Debug\net10.0\test.pdb
 C:\Users\LENOVO\source\repos\test\test\obj\Debug\net10.0\test.genruntimeconfig.cache
 C:\Users\LENOVO\source\repos\test\test\obj\Debug\net10.0\ref\test.dll
+C:\Users\LENOVO\source\repos\test\test\obj\Debug\net10.0\test.sourcelink.json
 C:\Users\LENOVO\source\repos\test\test\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
